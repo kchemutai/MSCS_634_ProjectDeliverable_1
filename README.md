@@ -144,13 +144,20 @@ These issues were resolved through careful data cleaning and explicit type conve
 # Repository Structure
 
 MSCS_634_ProjectDeliverable_1
-
-├── data
-│ └── clean_adult_dataset.csv
-
+│
 ├── notebooks
 │ └── data_cleaning_EDA.ipynb
-
+│
+├── data
+│ └── clean_adult_dataset.csv
+│
+├── screenshots
+│ ├── dataset_info.png
+│ ├── missing_values.png
+│ ├── age_distribution.png
+│ ├── income_distribution.png
+│ ├── correlation_matrix.png
+│
 ├── README.md
 └── .gitignore
 
